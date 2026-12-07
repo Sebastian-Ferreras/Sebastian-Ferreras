@@ -16,7 +16,7 @@
 
 
 
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me                                                                                                                                                                                                       
 
 I'm a **software developer** who enjoys turning ideas into reliable, well-built software. I care about clean code, solid architecture, and understanding the *why* behind every decision, and I like working on a project end to end, from the first idea to something people can actually use.
 
