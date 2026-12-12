@@ -25,13 +25,13 @@ I'm a **software developer** who enjoys turning ideas into reliable, well-built 
 
 I'm studying software development at **ITLA**, building full-stack projects with **ASP.NET Core** and **Next.js**, and learning automated UI testing.
 
----
+<img src="badges/divider.svg" alt="" width="100%">
 
 ### Tech Stack
 
 <img src="stack.png" alt="Tech stack: C#, .NET, Python, JavaScript, Next.js, Tailwind, MySQL, Git" width="100%">
 
----
+<img src="badges/divider.svg" alt="" width="100%">
 
 ### Github Stats
 
@@ -41,7 +41,7 @@ I'm studying software development at **ITLA**, building full-stack projects with
   <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Sebastian-Ferreras&langs_count=3&theme=dark_github"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=Sebastian-Ferreras&langs_count=3&theme=dark_github" width="260" align="middle" alt="Top languages"></a>
 </p>
 
----
+<img src="badges/divider.svg" alt="" width="100%">
 
 ### Contact me
 
