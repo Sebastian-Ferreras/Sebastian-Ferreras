@@ -23,7 +23,7 @@ I'm a **software developer** who enjoys turning ideas into reliable, well-built 
 
 ### Currently
 
-I'm studying software development at **ITLA**, building full-stack projects with **ASP.NET Core** and **Next.js**, and learning automated UI testing, AI skills and Deployment .
+I'm studying software development at **ITLA**, building full-stack projects and learning automated UI testing, AI skills and Deployment.
 
 <img src="badges/divider.svg" alt="" width="100%">
 
